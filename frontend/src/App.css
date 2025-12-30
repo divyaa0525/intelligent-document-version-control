@@ -1,0 +1,135 @@
+/* -------- GLOBAL -------- */
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: #f4f6fb;
+  color: #1f2937;
+}
+
+/* -------- PAGE -------- */
+.page {
+  padding: 30px;
+}
+
+/* -------- TOP BAR -------- */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(90deg, #1e3a8a, #2563eb);
+  color: white;
+  padding: 18px 24px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  margin-bottom: 25px;
+}
+
+.topbar h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  font-weight: 600;
+}
+
+/* -------- BUTTONS -------- */
+.actions button {
+  margin-left: 12px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  background: #f5c542;
+  color: #1e3a8a;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  transition: all 0.2s ease;
+}
+
+.actions button:hover {
+  transform: translateY(-1px);
+  background: #ffd966;
+}
+
+/* -------- LAYOUT -------- */
+.layout {
+  display: grid;
+  grid-template-columns: 2.2fr 1fr;
+  gap: 24px;
+}
+
+/* -------- EDITOR CARD -------- */
+.editor-card {
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* -------- SIDE PANEL -------- */
+.side-panel {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  max-height: 75vh;
+  overflow-y: auto;
+}
+
+.side-panel h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 0;
+}
+
+/* -------- VERSION ITEM -------- */
+.version-item {
+  border-left: 4px solid #1e3a8a;
+  background: #f9fafb;
+  padding: 14px;
+  margin-bottom: 14px;
+  border-radius: 6px;
+}
+
+.version-item b {
+  color: #1e3a8a;
+}
+
+.version-item p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+.version-item small {
+  color: #6b7280;
+}
+
+/* -------- ROLLBACK BUTTON -------- */
+.version-item button {
+  margin-top: 8px;
+  background: #1e3a8a;
+  color: white;
+  border: none;
+  padding: 7px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.version-item button:hover {
+  background: #172554;
+}
+
+/* -------- STATUS -------- */
+.status {
+  margin-top: 10px;
+  color: #15803d;
+  font-weight: 500;
+}
+
+/* -------- EMPTY TEXT -------- */
+.muted {
+  color: #6b7280;
+  font-style: italic;
+}
